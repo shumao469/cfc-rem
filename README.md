@@ -13,6 +13,6 @@ expected directory structure and input files from the original source package.
 
 ## License
 
-No open-source license was supplied with the package. All rights remain
+All rights remain
 with the respective rights holders; do not assume permission for redistribution
 or reuse. Dataset access and reuse are subject to the source dataset terms.
